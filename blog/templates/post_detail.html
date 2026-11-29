@@ -24,8 +24,6 @@
         <span>{{ post.categoria.nome }}</span>
       {% endif %}
 
-      <h2>{{ post.titulo }}</h2>
-
       {% if post.nome_cientifico %}
         <p><em>{{ post.nome_cientifico }}</em></p>
       {% endif %}
@@ -44,7 +42,6 @@
         <a href="{% url 'blog:post_update' slug=post.slug %}">Editar post</a>
         |
         <a href="{% url 'blog:post_delete' slug=post.slug %}">Excluir post</a>
-        {{ post.conteudo|linebreaks }}
       </div>
       {% endif %}
       {{ post.conteudo|linebreaks }}
