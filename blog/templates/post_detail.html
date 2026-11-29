@@ -44,6 +44,9 @@
         <a href="{% url 'blog:post_delete' slug=post.slug %}">Excluir post</a>
       </div>
       {% endif %}
+      {% if post.resumo %}
+        <p class="post-summary">{{ post.resumo }}</p>
+      {% endif %}
       {{ post.conteudo|linebreaks }}
       
       {% if post.imagens.all %}
