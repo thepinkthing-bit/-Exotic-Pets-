@@ -50,6 +50,8 @@ MEDIA_ROOT = BASE_DIR / "media"
 
 INSTALLED_APPS = [
     'blog',
+    'cloudinary_storage',
+    'cloudinary',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
